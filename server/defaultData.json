@@ -1,0 +1,109 @@
+{
+ "name": "Mohammad Nehal Alam",
+ "tagline": "GEB Undergraduate | Aspiring Bioinformatician | Python & Genomic Data Analysis",
+ "location": "Sylhet, Bangladesh · from Dhaka",
+ "links": {
+  "github": "",
+  "linkedin": "",
+  "email": "",
+  "orcid": ""
+ },
+ "about": "First-year Genetic Engineering and Biotechnology student at Shahjalal University of Science and Technology (SUST). Before university I spent a year collecting field data on urban light pollution in Dhaka, which earned a DarkSky International award and taught me that good biology starts with good data. I am now building Python skills to move from collecting data to analysing biological data at scale, aiming for an international MS/PhD in bioinformatics. I currently build with Python, JavaScript, Laravel and Git.",
+ "interests": [
+  "Bioinformatics & Genomic Data Analysis",
+  "Microbial Genomics & Pathogen Evolution",
+  "Environmental Health & Light-Pollution Research",
+  "Data Science for Biology"
+ ],
+ "projects": [
+  {
+   "title": "Artificial Light Intensity in Dhaka City",
+   "question": "How intense is artificial light across different sectors of Dhaka, and how does it compare with IES and DarkSky guidance?",
+   "tools": "Lux-meter field measurement, Statistics (mean, mode), IES & DarkSky standards",
+   "output": "A year of measurements (Feb 2024 – Jan 2025) across 7 sectors; manuscript submitted to JOMRA and under peer review.",
+   "github": "",
+   "colab": "",
+   "live": ""
+  },
+  {
+   "title": "Campus Tournament Management App",
+   "question": "How can a campus run fixtures, scores and standings reliably from any phone?",
+   "tools": "JavaScript, Web app, Vercel",
+   "output": "Live, deployed web application used for campus tournaments.",
+   "github": "",
+   "colab": "",
+   "live": "https://tournament-h.vercel.app"
+  },
+  {
+   "title": "School Management Website",
+   "question": "How can a school manage records and content through one web system?",
+   "tools": "Laravel, PHP, MySQL, Git/GitHub",
+   "output": "Full-stack website built in 2024 with a database back end.",
+   "github": "",
+   "colab": "",
+   "live": ""
+  }
+ ],
+ "skills": [
+  {
+   "group": "Programming & Scripting",
+   "items": "Python (learning), JavaScript, HTML/CSS, PHP, Laravel, MySQL, Git/GitHub"
+  },
+  {
+   "group": "Bioinformatics & Data",
+   "items": "Research & data analysis, Lux/field data statistics, Python for biology (in progress)"
+  },
+  {
+   "group": "Wet-Lab & Domain Knowledge",
+   "items": "Nutrient media preparation, Streak & spread plate, Gram staining, Sterilization, Selective & differential media"
+  }
+ ],
+ "education": [
+  {
+   "degree": "B.Sc. in Genetic Engineering and Biotechnology",
+   "school": "Shahjalal University of Science and Technology (SUST), Sylhet",
+   "years": "2026 – present",
+   "courses": "Principles of Genetics, Basic Biochemistry, Cytology, Basic Plant Science"
+  },
+  {
+   "degree": "Higher Secondary Certificate (Science), GPA 5.00",
+   "school": "Government Science College, Dhaka",
+   "years": "2025",
+   "courses": ""
+  },
+  {
+   "degree": "Secondary School Certificate, GPA 5.00",
+   "school": "Monipur High School, Dhaka",
+   "years": "2023",
+   "courses": ""
+  }
+ ],
+ "writing": [
+  {
+   "title": "Assessment of Artificial Light Intensity in Dhaka City: Addressing Light Pollution and Mitigation Strategies",
+   "note": "Manuscript submitted to the Journal of Multidisciplinary Research Advancements (JOMRA), under peer review.",
+   "url": ""
+  }
+ ],
+ "awards": [
+  {
+   "title": "DarkSky International Rising Star Award",
+   "detail": "2025 · for light-pollution advocacy and research"
+  },
+  {
+   "title": "1st Runner-up, 5th BAFSD National Science Festival",
+   "detail": "2024 · project display, BAF Shaheen College Dhaka"
+  },
+  {
+   "title": "2nd Runner-up (Regional), Bangladesh Biology Olympiad",
+   "detail": "2024"
+  },
+  {
+   "title": "Participant, National Bangladesh Earth Olympiad",
+   "detail": "2023"
+  }
+ ],
+ "certs": [],
+ "photo": "",
+ "contactNote": ""
+}
